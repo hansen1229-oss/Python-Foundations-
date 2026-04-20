@@ -1,0 +1,6 @@
+print('Unit Converter Code')
+
+
+inches = float(input('Enter inches:'))
+centimeters = inches * 2.54
+print(inches, 'inches =', centimeters, 'cm')
